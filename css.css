@@ -1,0 +1,172 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+/* navbar */
+
+header{
+background:#020617;
+padding:15px 40px;
+position:sticky;
+top:0;
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-weight:bold;
+font-size:20px;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+}
+
+.nav-links li{
+margin-left:20px;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+}
+
+.menu-toggle{
+display:none;
+font-size:25px;
+cursor:pointer;
+}
+
+/* hero */
+
+.hero{
+height:80vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:15px;
+}
+
+.btn{
+background:#3b82f6;
+padding:12px 25px;
+border-radius:8px;
+text-decoration:none;
+color:white;
+}
+
+/* sections */
+
+.section{
+padding:80px 10%;
+text-align:center;
+}
+
+/* cards */
+
+.cards{
+display:flex;
+gap:20px;
+justify-content:center;
+margin-top:40px;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:10px;
+width:250px;
+}
+
+/* case studies */
+
+.cases{
+display:flex;
+gap:30px;
+justify-content:center;
+margin-top:40px;
+flex-wrap:wrap;
+}
+
+.case-card{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+width:300px;
+height: auto;
+}
+
+.case-card img{
+width:100%;
+
+border-radius:8px;
+margin-bottom:15px;
+}
+
+.th{
+    width:250px;
+    height: 250px;
+    border-radius:50%;
+    margin-bottom:15px;
+    border: solid 2px white;
+}
+
+/* footer */
+
+footer{
+text-align:center;
+padding:30px;
+background:#020617;
+margin-top:40px;
+}
+
+/* responsive */
+
+@media(max-width:768px){
+
+.cards{
+flex-direction:column;
+align-items:center;
+}
+
+.nav-links{
+display:none;
+flex-direction:column;
+background:#020617a1;
+position:absolute;
+top:60px;
+gap: 50px;
+right:0px;
+padding:20%;
+font-size: 20px;
+border-radius: 0 0px 0px 30px;
+}
+
+.nav-links.active{
+display:flex;
+}
+
+.menu-toggle{
+display:block;
+}
+
+}
